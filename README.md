@@ -84,4 +84,4 @@ See the comments and examples in `BMA_script` for details on model specification
 
 ## Reference
 
-Makieła, K. (2026). "Model uncertainty under non-Gaussian errors: Bayesian model averaging and selection in stochastic frontier models". *Central European Journal of Economic Modelling and Econometrics, 18*(2), 219–252. [DOI: 10.24425/cejeme.2026.17367](https://doi.org/10.24425/cejeme.2026.17367)
+Makieła, K. (2026). "Model uncertainty under non-Gaussian errors: Bayesian model averaging and selection in stochastic frontier models". *Central European Journal of Economic Modelling and Econometrics, 18*(2), 219–252. DOI: [10.24425/cejeme.2026.17367](https://doi.org/10.24425/cejeme.2026.17367)
